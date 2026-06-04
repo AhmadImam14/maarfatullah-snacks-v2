@@ -115,10 +115,22 @@ body.dark .navbar{
 .hero-content h1{
   font-size:clamp(2rem, 6vw, 4rem);
   line-height:1.1;
+  z-index: 0;
 }
 
 .hero-content p{
   font-size:clamp(1rem, 2vw, 1.25rem);
+}
+
+.products{
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.products h2{
+  padding:20px;
 }
 
 .btn{
@@ -133,20 +145,31 @@ body.dark .navbar{
 
 /* GRID */
 .grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-  gap:15px;
-  padding:20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 260px));
+  gap: 25px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1100px;   /* 👈 THIS FIXES THE EMPTY SPACE */
+  margin: 0 auto;
+  padding: 20px;
 }
 
 .card{
-  background:white;
-  border-radius:15px;
-  overflow:hidden;
-  box-shadow:0 10px 25px rgba(0,0,0,0.08);
-  transform:translateY(20px);
-  opacity:0;
-  transition:0.6s;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+  max-width: 320px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
 }
 
 body.dark .card{
@@ -202,6 +225,7 @@ body.dark .card{
   background:white;
   transition:0.3s;
   padding:20px;
+  z-index:999;
 }
 
 body.dark .cart-panel{
@@ -232,11 +256,11 @@ body.dark .cart-panel{
 }
 
 /* FADE IN ANIMATION */
-/* .fade{
+.fade{
   opacity:0;
   transform:translateY(30px);
   transition:0.8s ease;
-} */
+}
 
 .fade.show{
   opacity:1;

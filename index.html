@@ -44,68 +44,9 @@
 </section>
 
 <!-- PRODUCTS -->
-<section id="products" class="products">
-  <h2 class="fade">Our Menu</h2>
-
-  <div class="grid">
-
-    <div class="card fade">
-      <img src="images/coconut.PNG">
-      <h3>Coconut Drink</h3>
-      <p>Soft sweet Juice</p>
-      <div class="row">
-        <span>₦1500</span>
-        <div class="qty">
-          <button onclick="changeQty('Puff Puff',1500,-1)">-</button>
-          <span id="qty-Puff Puff">0</span>
-          <button onclick="changeQty('Puff Puff',1500,1)">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="card fade">
-      <img src="images/cookie.jpeg">
-      <h3>Cookie</h3>
-      <p>Crispy triangle delight</p>
-      <div class="row">
-        <span>₦2000</span>
-        <div class="qty">
-          <button onclick="changeQty('Samosa',2000,-1)">-</button>
-          <span id="qty-Samosa">0</span>
-          <button onclick="changeQty('Samosa',2000,1)">+</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="card fade">
-      <img src="images/gireba.jpg">
-      <h3>Gireba</h3>
-      <p>Crunchy filling</p>
-      <div class="row">
-        <span>₦2500</span>
-        <div class="qty">
-          <button onclick="changeQty('Spring Roll',2500,-1)">-</button>
-          <span id="qty-Spring Roll">0</span>
-          <button onclick="changeQty('Spring Roll',2500,1)">+</button>
-        </div>
-      </div>
-    </div>
-
-        <div class="card fade">
-      <img src="images/cupcakes.png">
-      <h3>Cupcakes</h3>
-      <p>Crispy shaped delights</p>
-      <div class="row">
-        <span>₦1000/4</span>
-        <div class="qty">
-          <button onclick="changeQty('Cupcake',1000,-1)">-</button>
-          <span id="qty-Cupcake">0</span>
-          <button onclick="changeQty('Cupcake',1000,1)">+</button>
-        </div>
-      </div>
-    </div>
-
-  </div>
+<section class="products">
+  <h2>Our Menu⤵︎</h2>
+  <div id="products-grid" class="grid"></div>
 </section>
 
 <!-- ABOUT -->
@@ -139,6 +80,7 @@
   <p>© 2026 Maarifatullah Snacks</p>
 </footer>
 
-<script src="script.js"></script>
+<script type="module" src="script.js"></script>
+<!-- <script type="module" src="products.js"></script> -->
 </body>
 </html>
